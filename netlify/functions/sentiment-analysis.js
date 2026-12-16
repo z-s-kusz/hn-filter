@@ -17,7 +17,7 @@ async function getSentimentAnalysis(subject, text) {
                     content: `Classify the sentiment of the message \"${text.toLowerCase()}\" in regards to ${subject.toLowerCase()}.`,
                 },
             ],
-            model: 'gpt-4o-mini',
+            model: 'gpt-6-luna',
         });
 
         const assesment = completion.choices[0].message.content;
